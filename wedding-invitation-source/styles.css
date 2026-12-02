@@ -49,3 +49,166 @@ body{background-color:#d8d2c6;background-image:radial-gradient(#5e55451c .55px,t
 .letter-sign{margin-top:8px;font-size:8px}
 .seal{display:none}
 .letter-sign{align-self:center;margin-top:3px}
+
+/* Original lace-edged invitation card layered over a quiet envelope */
+@font-face{
+  font-family:"Ownglyph Ggook";
+  src:url("./assets/Ownglyph_Ggook.ttf") format("truetype");
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+.hero{isolation:isolate;min-height:min(860px,calc(100svh - 54px));padding:76px 23px 26px;justify-content:space-between;align-items:center}
+.hero::before,.hero::after{display:none}
+.hero-envelope{position:absolute;z-index:-1;left:50%;top:43%;width:min(88%,330px);aspect-ratio:1.36;transform:translate(-50%,-50%) rotate(-10deg);border:1px solid #d8d7d2;background:linear-gradient(148deg,#fff 4%,#f5f5f2 78%,#e9e8e3);box-shadow:0 13px 24px #25231d18}
+.hero-envelope::before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49.5%,#d3d2cd 50%,transparent 50.5%),linear-gradient(35deg,transparent 49.5%,#d9d8d3 50%,transparent 50.5%)}
+.hero-envelope span{position:absolute;left:-1px;right:-1px;top:-1px;height:56%;background:linear-gradient(155deg,#fff,#f0f0ed);clip-path:polygon(0 0,100% 0,50% 100%);border:1px solid #dddbd6;filter:drop-shadow(0 2px 2px #3331)}
+.hero-card{position:relative;isolation:isolate;width:min(100%,340px);min-height:355px;margin:auto 0 14px;padding:43px 24px 36px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#282722;font-family:"Ownglyph Ggook","Noto Sans KR",sans-serif}
+.hero-card::before,.hero-card::after{content:"";position:absolute;pointer-events:none}
+.hero-card::before{inset:-7px;z-index:-2;background:radial-gradient(circle at 50% 50%,#fff 0 4.7px,transparent 5.2px) 0 0/11px 11px repeat;filter:drop-shadow(0 4px 9px #28251c22)}
+.hero-card::after{inset:5px;z-index:-1;background:linear-gradient(140deg,#fff 0%,#fdfdfb 62%,#f7f7f4 100%);border:1px solid #e2e1dc;box-shadow:inset 0 0 0 1px #fff}
+.hero-card .eyebrow{font-family:inherit;font-size:13px;line-height:1.3;letter-spacing:.08em;color:#77746e}
+.hero-card .hero-ornament{width:74px;height:24px;margin:14px auto 5px;stroke:#99958c;stroke-width:.9;opacity:.75}
+.hero-card .hero-rule{width:29px;height:1px;margin:8px auto 18px;background:#c0bcb2}
+.hero-card h1{font-family:inherit;font-size:clamp(25px,7.3vw,32px);line-height:1.35;letter-spacing:0;font-weight:400;color:#292823;margin:0 0 17px;white-space:nowrap}
+.hero-card h1 span{font-size:.78em;color:#8f8a80;margin:0 3px;font-weight:400}
+.hero-card .hero-sub{font-size:clamp(15px,4.4vw,17px);line-height:1.9;color:#4e4b44;margin:0}
+.hero-card .hero-details{width:100%;gap:5px;margin-top:21px;font-size:12px;line-height:1.6;letter-spacing:.015em;color:#69655d}
+.hero-card .hero-details span:first-child{font-size:14px;letter-spacing:.02em}
+.hero-card .hero-details b{font-size:10px;color:#827d73;font-weight:400;margin-left:3px;letter-spacing:.06em}
+.hero .scroll-cue{position:relative;z-index:1;margin:0;padding:12px 0 0;color:#77736c;font-size:9px}
+.hero .scroll-cue i{height:19px;background:#aaa69c}
+@media(max-width:360px){
+  .hero{padding:68px 17px 22px}
+  .hero-card{min-height:330px;padding:35px 20px 31px}
+  .hero-card h1{font-size:clamp(22px,7.2vw,25px)}
+  .hero-card .hero-sub{font-size:14px}
+  .hero-card .hero-details{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.hero-envelope,.hero-card{transition:none}}
+/* Bright white stationery palette */
+:root{--ink:#252420;--muted:#77746e;--paper:#fff;--line:#e7e6e1;--accent:#9b978e;color:var(--ink);background:#fff}
+body{background:#fff;background-image:none}
+.invite{background:#fff;background-image:none;box-shadow:0 12px 40px #1716120d}
+.section,.ending{border-color:#efeeea}
+.hero-envelope{background:linear-gradient(148deg,#fff 4%,#fafaf8 78%,#f1f1ee);border-color:#e0dfda}
+.hero-envelope::before{background:linear-gradient(145deg,transparent 49.5%,#deddd8 50%,transparent 50.5%),linear-gradient(35deg,transparent 49.5%,#e2e1dc 50%,transparent 50.5%)}
+.hero-envelope span{background:linear-gradient(155deg,#fff,#f7f7f5);border-color:#e5e4df}
+.letter-paper,.envelope-back,.envelope-front,.ticket,.map-card,.map-caption,.photo-dialog{background-color:#fff;background-image:none}
+.map-art,.photo-image,.photo-dialog>img{background-color:#fff}
+
+/* Clean instant-film photo frames inspired by the supplied reference */
+.polaroid{
+  overflow:hidden;
+  padding:11px 11px 39px;
+  border:1px solid #e2e1de;
+  border-radius:2px;
+  background:
+    radial-gradient(#8b877c0a .55px,transparent .8px) 0 0/5px 5px,
+    linear-gradient(145deg,#fff 0%,#fdfdfb 100%);
+  box-shadow:0 8px 22px #1e1d1a20, inset 0 0 0 2px #fff;
+}
+.polaroid .photo-image{
+  position:static;
+  display:block;
+  width:100%;
+  height:100%;
+  padding:2px;
+  object-fit:cover;
+  background:#f4f3f0;
+  border:1px solid #e6e4df;
+}
+.polaroid::before,.polaroid::after{content:none}
+.photo-one{transform:rotate(-5deg)}
+.photo-two{transform:rotate(1deg)}
+.photo-three{transform:rotate(5deg)}
+.polaroid:focus-visible,.polaroid:hover,.polaroid.active{
+  outline:1px solid #aaa69e;
+}
+@media(max-width:360px){
+  .polaroid{padding:10px 10px 35px}
+}
+
+/* Keep the letter inside the closed envelope until it is opened. */
+.envelope .letter-paper{top:-7px;bottom:auto;height:228px;z-index:1;opacity:0;transform:translateY(145px);transition:transform .8s cubic-bezier(.2,.75,.25,1),opacity .35s ease,height .7s ease}
+.envelope.open .letter-paper{top:-7px;height:228px;z-index:5;opacity:1;transform:translateY(-76px);transition-delay:.18s}
+@media(max-width:360px){.envelope.open .letter-paper{transform:translateY(-72px)}}
+/* Prevent any edge of the letter from showing while the envelope is closed. */
+.envelope:not(.open) .letter-paper{visibility:hidden;pointer-events:none;transform:translateY(180px)}
+.envelope.open .letter-paper{visibility:visible}
+
+/* White lace inspired title frame for the invitation hero. */
+.hero{background:#fff}
+.hero-card{width:min(100%,352px);min-height:410px;padding:52px 28px 44px}
+.hero-card::before{inset:-12px;border:1px solid #e6e4df;border-radius:48% / 36%;background-color:#fff;background-image:radial-gradient(ellipse at center,#fff 0 4px,transparent 4.8px),radial-gradient(ellipse at center,#f5f4f1 0 1px,transparent 1.8px);background-size:12px 12px,6px 6px;background-position:0 0,3px 3px;box-shadow:0 7px 20px #25231d12;filter:none}
+.hero-card::after{inset:9px;border:1px solid #e4e2dc;border-radius:48% / 36%;background:#fff;box-shadow:inset 0 0 0 5px #fafaf8,inset 0 0 0 6px #eceae5}
+.hero-card .eyebrow{color:#716e67}
+.hero-card .hero-ornament{stroke:#b7b4ac}
+.hero-card .hero-rule{background:#d1cfc8}
+.hero-card h1,.hero-card h1 span{color:#34322d}
+.hero-card .hero-sub{color:#55524c}
+.hero-card .hero-details{color:#68655e}
+.hero-card .hero-details b{color:#858178}
+@media(max-width:360px){.hero-card{min-height:390px;padding:48px 23px 40px}.hero-card::before{inset:-9px}}
+
+/* Use the supplied lace artwork itself as the white hero frame. */
+.hero-card{width:min(100%,366px);min-height:0;height:auto;aspect-ratio:1024/1792;padding:23% 16% 22%;background:url("./assets/white-lace-frame.png") center/100% 100% no-repeat}
+.hero-card::before,.hero-card::after{display:none}
+.hero-card .hero-ornament{margin:10px auto 3px}
+.hero-card .hero-rule{margin:5px auto 14px}
+.hero-card h1{font-size:clamp(24px,6.6vw,30px);margin-bottom:13px}
+.hero-card .hero-sub{font-size:clamp(14px,4vw,16px);line-height:1.8}
+.hero-card .hero-details{margin-top:16px;font-size:10px;line-height:1.5}
+.hero-card .hero-details span:first-child{font-size:11px}
+.hero-card .hero-details b{font-size:8px}
+@media(max-width:360px){.hero-card{width:min(100%,330px);padding:23% 15% 22%}.hero-card .hero-details{font-size:9px}.hero-card h1{font-size:24px}}
+.hero-card{aspect-ratio:1046/1503}
+/* Remove the envelope illustration behind the hero lace frame. */
+.hero-envelope{display:none}
+
+/* Arrange the existing invitation details like the reference's save-the-date card. */
+.hero-card{padding:20% 15% 19%;justify-content:center}
+.hero-card>.eyebrow{font-size:9px;letter-spacing:.18em}
+.hero-card .save-date-title{font-family:"Snell Roundhand","Brush Script MT","Segoe Script",cursive;font-size:clamp(43px,12vw,55px);font-weight:400;line-height:.91;letter-spacing:-.045em;margin:9px 0 13px;color:#4c4942}
+.hero-card .hero-date{font-family:"Ownglyph Ggook","Noto Sans KR",sans-serif;font-size:clamp(13px,3.7vw,15px);line-height:1.75;letter-spacing:.035em;color:#44413b;margin:0}
+.hero-card .hero-rule{width:25px;margin:10px auto 9px}
+.hero-card .hero-sub{font-size:12px;line-height:1.7;margin:0;color:#615e57}
+.hero-card .hero-names{font-family:"Ownglyph Ggook","Noto Sans KR",sans-serif;font-size:13px;line-height:1.4;letter-spacing:.08em;color:#45423c;margin:7px 0 0}
+.hero-card .hero-names span{color:#aaa69d;margin:0 4px}
+.hero-card .hero-details{display:grid;gap:1px;margin-top:8px;font-family:'Noto Sans KR',sans-serif;font-size:7px;line-height:1.45;letter-spacing:.12em;color:#77736b}
+.hero-card .hero-details span:first-child{font-size:8px;letter-spacing:.15em}
+.hero-card .hero-details b{display:none}
+@media(max-width:360px){.hero-card{padding:20% 14% 19%}.hero-card .save-date-title{font-size:43px;margin:7px 0 10px}.hero-card .hero-date{font-size:12px}.hero-card .hero-sub{font-size:11px}.hero-card .hero-details{font-size:6.5px}}
+/* Remove the extra rear flap that made the envelope look doubled. */
+.envelope-back::before{display:none}
+/* Reduce the empty space above the lace invitation in the hero. */
+.hero{padding-top:24px;padding-bottom:14px;justify-content:space-between}
+.hero-card{margin:0 0 8px}
+.scroll-cue{padding-top:24px}
+@media(max-width:360px){.hero{padding-top:18px;padding-bottom:10px}.scroll-cue{padding-top:18px}}
+/* Balance space around the title card and remove the excess below the hero. */
+.hero{min-height:0;height:auto;padding:30px 23px 12px;justify-content:flex-start;gap:8px}
+.hero-card{margin:0}
+.scroll-cue{margin-top:0;padding-top:0}
+@media(max-width:360px){.hero{padding:24px 22px 10px;gap:6px}}
+/* Light, widely tracked English event text inspired by the supplied sample. */
+.hero-card .hero-english-copy{font-family:Arial,Helvetica,sans-serif;font-size:clamp(6.5px,1.8vw,7.5px);font-weight:300;line-height:1.9;letter-spacing:.15em;text-transform:uppercase;color:#77736c}
+@media(max-width:360px){.hero-card .hero-english-copy{font-size:6.2px;letter-spacing:.12em}}
+
+/* Account accordion, scoped to this new section only. */
+.account-section{padding-top:64px;padding-bottom:56px}
+.account-section .section-heading{margin-bottom:24px}
+.account-list{display:grid;gap:10px}
+.account-card{border:1px solid #e8e6e1;background:#fff}
+.account-card summary{list-style:none;cursor:pointer;padding:15px 17px;display:flex;align-items:center;justify-content:space-between;font-size:14px;color:#34322d}
+.account-card summary::-webkit-details-marker{display:none}
+.account-card summary span{font-size:18px;color:#858178;transition:transform .2s}
+.account-card[open] summary span{transform:rotate(45deg)}
+.account-details{padding:0 17px 14px;border-top:1px solid #efeee9}
+.account-details p{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:8px;margin:0;padding:10px 0;border-bottom:1px solid #f2f1ee;font-size:12px}
+.account-details p:last-child{border-bottom:0}
+.account-details p>span{color:#88847c}
+.account-details p>b{font-weight:400;color:#36342f}
+.account-copy{border:1px solid #dedbd5;background:#fff;padding:5px 10px;color:#555149;font:inherit;font-size:11px;cursor:pointer}
+.account-toast{min-height:1.5em;margin:10px 0 0;text-align:center;color:#77736b;font-size:11px;opacity:0;transition:opacity .2s}
+.account-toast.visible{opacity:1}

@@ -18,17 +18,18 @@
   <main class="invite" id="top">
     <header class="topline"><a href="#top" aria-label="맨 위로">Y · J</a><span>WEDDING INVITATION</span><button id="shareButton" aria-label="청첩장 공유">SHARE</button></header>
     <section class="hero reveal" aria-labelledby="hero-title">
-      <svg class="clip-mark" viewBox="0 0 36 34" aria-hidden="true"><path d="M12 14V8a6 6 0 0 1 12 0v17a8 8 0 0 1-16 0V9a3.5 3.5 0 0 1 7 0v15a1 1 0 0 1-2 0V11"/><path d="M10 31h16"/></svg>
-      <p class="eyebrow">SAVE THE DATE</p>
-      <svg class="hero-ornament" viewBox="0 0 112 34" aria-hidden="true"><path d="M29 8a10 10 0 1 0 10 16A8 8 0 0 1 29 8Z"/><path d="m56 6 1.5 4.2L62 12l-4.5 1.6L56 18l-1.6-4.4L50 12l4.4-1.8L56 6Zm21 12 1 2.6 2.8 1-2.8 1-1 2.8-1-2.8-2.8-1 2.8-1L77 18Z"/><path d="M42 28h18m8 0h12"/></svg>
-      <div class="hero-rule"></div>
-      <h1 id="hero-title">김영래 <span>&</span> 김지희</h1>
-      <p class="hero-sub">두 사람이 함께 걷기로 약속하는 날,<br>소중한 분들을 초대합니다.</p>
-      <div class="hero-details"><span>2027. 04. 17 <b>SATURDAY</b></span><span>2:30 PM</span><span>THE LINK HOTEL SEOUL · 7F WHITE HALL</span></div>
+      <div class="hero-envelope" aria-hidden="true"><span></span></div>
+      <div class="hero-card">
+        <p class="eyebrow">WEDDING INVITATION</p>
+        <h1 id="hero-title" class="save-date-title">Save the<br>Date</h1>
+        <p class="hero-date">2027년 4월 17일<br>토요일 오후 2시 30분<br>더링크호텔서울 7F 화이트홀</p>
+        <div class="hero-rule"></div>
+        <p class="hero-sub hero-english-copy">APRIL 17 · 2027<br>SATURDAY · 2:30 PM<br>THE LINK HOTEL SEOUL</p>
+      </div>
       <a class="scroll-cue" href="#letter">SCROLL TO DISCOVER <i aria-hidden="true"></i></a>
     </section>
     <section class="section letter-section reveal" id="letter">
-      <div class="section-heading"><p class="eyebrow">A LETTER FOR YOU</p><h2>마음을 담아 전합니다</h2></div>
+      <div class="section-heading"><p class="eyebrow">A LETTER FOR YOU</p><h2>소중한 분들을 초대합니다</h2></div>
       <button class="envelope" id="envelope" aria-expanded="false" aria-label="편지 봉투 열기">
         <span class="letter-paper"><span class="eyebrow">DEAR OUR BELOVED</span><span class="letter-copy">서로 다른 길을 걷던 두 사람이<br>이제 같은 방향을 바라보며<br>새로운 시작을 하려 합니다.<br><br>저희의 첫걸음에 함께하시어<br>따뜻한 축복으로 자리를 빛내 주세요.</span><span class="letter-sign">영래 · 지희 드림</span></span>
         <span class="envelope-back"></span><span class="envelope-flap"></span><span class="envelope-front"></span><span class="seal" aria-hidden="true">YJ</span>
@@ -38,26 +39,40 @@
     <section class="section notes-section reveal" id="notes">
       <div class="section-heading"><p class="eyebrow">NOTES FROM OUR PEOPLE</p><h2>함께한 순간의 조각</h2><p class="section-intro">사진을 누르면 작은 마음이 펼쳐집니다.</p></div>
       <div class="polaroid-stack">
-        <button class="polaroid photo-one" data-note="오래도록 서로의 가장 좋은 친구가 되어 행복하게 살겠습니다." aria-label="첫 번째 사진 확대와 메모 보기"><img class="photo-image" src="./assets/couple-01.jpg" alt="계단에 나란히 앉은 두 사람" loading="lazy"></button>
-        <button class="polaroid photo-two" data-note="함께 웃고, 천천히 서로를 알아가며 여기까지 왔어요." aria-label="두 번째 사진 확대와 메모 보기"><img class="photo-image" src="./assets/couple-02.jpg" alt="벽돌 벽 앞에 함께 선 두 사람" loading="lazy"></button>
-        <button class="polaroid photo-three" data-note="우리의 시작을 따뜻하게 지켜봐 주세요." aria-label="세 번째 사진 확대와 메모 보기"><img class="photo-image" src="./assets/couple-03.jpg" alt="서로를 바라보며 웃는 두 사람" loading="lazy"></button>
+        <button class="polaroid photo-one" data-note="오래도록 서로의 가장 좋은 친구가 되어 행복하게 살겠습니다." aria-label="첫 번째 사진 확대와 메모 보기"><img class="photo-image" src="./assets/IMG_2122.JPG" alt="계단에 나란히 앉은 두 사람" loading="lazy"></button>
+        <button class="polaroid photo-two" data-note="함께 웃고, 천천히 서로를 알아가며 여기까지 왔어요." aria-label="두 번째 사진 확대와 메모 보기"><img class="photo-image" src="./assets/WKD07984%20%E1%84%87%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A1.JPEG" alt="벽돌 벽 앞에 함께 선 두 사람" loading="lazy"></button>
+        <button class="polaroid photo-three" data-note="우리의 시작을 따뜻하게 지켜봐 주세요." aria-label="세 번째 사진 확대와 메모 보기"><img class="photo-image" src="./assets/WKD07977%20%E1%84%87%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A1.JPEG" alt="서로를 바라보며 웃는 두 사람" loading="lazy"></button>
       </div>
       <div class="photo-note" id="photoNote" aria-live="polite"></div>
     </section>
     <dialog id="photoDialog" class="photo-dialog" aria-label="사진 크게 보기"><button class="photo-modal-close" id="closePhoto" aria-label="사진 닫기">×</button><img id="expandedPhoto" alt=""><p id="expandedPhotoNote"></p></dialog>
     <section class="section party-section reveal" id="party">
       <div class="section-heading"><p class="eyebrow">THE PARTY</p><h2>기쁜 날, 함께해요</h2></div>
-      <article class="ticket"><div class="ticket-top"><span>WEDDING DAY</span><span>NO. 20270417</span></div><div class="ticket-date"><strong>17</strong><div><b>APRIL 2027</b><span>SATURDAY · 2:30 PM</span></div></div><div class="ticket-line"></div><dl><div><dt>PLACE</dt><dd>더링크호텔서울 7F 화이트홀</dd></div><div><dt>ADDRESS</dt><dd>서울 구로구 경인로 610</dd></div><div><dt>DRESS CODE</dt><dd id="dressCode"></dd></div></dl><div class="ticket-stub">ADMIT<br>ONE</div></article>
+      <article class="ticket"><div class="ticket-top"><span>WEDDING DAY</span><span>NO. 20270417</span></div><div class="ticket-date"><strong>17</strong><div><b>APRIL 2027</b><span>SATURDAY · 2:30 PM</span></div></div><div class="ticket-line"></div><dl><div><dt>PLACE</dt><dd>더링크호텔서울 7F 화이트홀</dd></div><div><dt>ADDRESS</dt><dd>서울 구로구 경인로 610</dd></div></dl><div class="ticket-stub">ADMIT<br>ONE</div></article>
     </section>
     <section class="section map-section reveal" id="map">
       <div class="section-heading"><p class="eyebrow">COME FIND US</p><h2>오시는 길</h2></div>
-      <div class="map-card"><div class="map-art"><img class="map-image" src="./assets/venue-map.jpg" alt="더링크호텔서울 약도: 서울 구로구 경인로 610" loading="lazy"></div><div class="map-caption"><div><b>더링크호텔서울</b><span>7F 화이트홀</span><span>서울 구로구 경인로 610</span></div><button id="copyAddress" class="copy-button">주소 복사</button></div></div>
+      <div class="map-card"><div class="map-art"><img class="map-image" src="./assets/%E1%84%8E%E1%85%A5%E1%86%BC%E1%84%8E%E1%85%A5%E1%86%B8%E1%84%8C%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%A3%E1%86%A8%E1%84%83%E1%85%A9.jpg" alt="더링크호텔서울 약도: 서울 구로구 경인로 610" loading="lazy"></div><div class="map-caption"><div><b>더링크호텔서울</b><span>7F 화이트홀</span><span>서울 구로구 경인로 610</span></div><button id="copyAddress" class="copy-button">주소 복사</button></div></div>
       <nav class="map-links" aria-label="지도 앱에서 열기"><a href="https://map.naver.com/p/search/서울%20구로구%20경인로%20610%20더링크호텔서울" target="_blank" rel="noopener noreferrer">NAVER MAP <span>↗</span></a><a href="https://map.kakao.com/link/search/서울%20구로구%20경인로%20610%20더링크호텔서울" target="_blank" rel="noopener noreferrer">KAKAO MAP <span>↗</span></a><a href="tmap://search?name=%EC%84%9C%EC%9A%B8%20%EA%B5%AC%EB%A1%9C%EA%B5%AC%20%EA%B2%BD%EC%9D%B8%EB%A1%9C%20610%20%EB%8D%94%EB%A7%81%ED%81%AC%ED%98%B8%ED%85%94%EC%84%9C%EC%9A%B8">T MAP <span>↗</span></a></nav>
     </section>
     <section class="section rsvp-section reveal" id="rsvp">
       <div class="section-heading"><p class="eyebrow">RSVP</p><h2>참석 여부를 알려주세요</h2><p class="section-intro">보내주시는 답변은 자리를 준비하는 데 소중히 사용하겠습니다.</p></div>
       <button class="primary-button" id="openRsvp">참석 여부 회신하기 <span>→</span></button>
       <p class="rsvp-deadline" id="rsvpDeadline"></p>
+    </section>
+    <section class="section account-section reveal" id="accounts">
+      <div class="section-heading"><p class="eyebrow">GIFT</p><h2>마음 전하실 곳</h2></div>
+      <div class="account-list">
+        <details class="account-card">
+          <summary>신랑 측 <span aria-hidden="true">＋</span></summary>
+          <div class="account-details"><p><span>은행</span><b>은행명</b></p><p><span>계좌번호</span><b>계좌번호</b><button class="account-copy" type="button" data-account="은행명 계좌번호 예금주">복사</button></p><p><span>예금주</span><b>예금주</b></p></div>
+        </details>
+        <details class="account-card">
+          <summary>신부 측 <span aria-hidden="true">＋</span></summary>
+          <div class="account-details"><p><span>은행</span><b>은행명</b></p><p><span>계좌번호</span><b>계좌번호</b><button class="account-copy" type="button" data-account="은행명 계좌번호 예금주">복사</button></p><p><span>예금주</span><b>예금주</b></p></div>
+        </details>
+      </div>
+      <p class="account-toast" id="accountToast" role="status" aria-live="polite"></p>
     </section>
     <footer class="ending reveal"><p class="eyebrow">WITH LOVE</p><h2>두 사람의 새로운 계절,<br>함께 축복해 주세요.</h2><div class="footer-names">김영래 <span>·</span> 김지희</div><svg class="ending-sprig" viewBox="0 0 100 54" aria-hidden="true"><path d="M50 49c0-18 1-29 1-42M50 39c-10-8-19-12-28-12m29 4c10-9 19-13 28-14m-29 5c-6-8-12-11-19-13m20 35c8-6 16-8 24-8"/><path d="M21 26c8-2 14 0 19 7-8 2-14 0-19-7Zm38-9c5-7 12-10 20-9-4 8-11 11-20 9ZM30 7c8 1 13 5 16 12-8 0-14-4-16-12Zm20 35c6-6 13-8 21-7-5 7-12 10-21 7Z"/></svg><p class="footer-date">2027. 04. 17 · SATURDAY</p><a class="back-top" href="#top">BACK TO TOP ↑</a><small>© YOUNGRAE & JIHEE</small></footer>
   </main>

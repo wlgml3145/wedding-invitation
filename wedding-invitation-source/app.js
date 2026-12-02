@@ -2,7 +2,6 @@
   const d = window.INVITATION;
   const cfg = window.RSVP_CONFIG;
   const address = `${d.venue} ${d.address}`;
-  document.querySelector('#dressCode').textContent = d.dressCode;
   document.querySelector('#rsvpDeadline').textContent = d.rsvpDeadline;
   document.querySelector('#privacyText').textContent = `수집 목적: ${d.privacyPurpose} 수집 항목: ${d.privacyItems}. 보관 기간: ${d.privacyPeriod}.`;
   const photoCards = [...document.querySelectorAll('.polaroid')];
@@ -89,3 +88,13 @@
   document.querySelector('#exportCsv').addEventListener('click',async()=>{try{const rows=await adminFetch('/rest/v1/rsvps?select=id,name,attending,guest_count,message,created_at&order=created_at.desc');const q=v=>'"'+String(v??'').replaceAll('"','""')+'"';const csv=['id,name,attending,guest_count,message,created_at',...rows.map(r=>[r.id,r.name,r.attending?'참석':'불참',r.guest_count,r.message,r.created_at].map(q).join(','))].join('\r\n');const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='wedding-rsvp.csv';a.click();URL.revokeObjectURL(a.href);}catch(ex){document.querySelector('#adminPanelError').textContent=ex.message;}});
   const hostLink=document.createElement('a');hostLink.href='#host';hostLink.className='host-link';hostLink.textContent='HOST';hostLink.addEventListener('click',e=>{e.preventDefault();adminDialog.showModal();showAdmin();});document.querySelector('.ending').append(hostLink);
 })();
+  const accountToast=document.querySelector('#accountToast');
+  let accountToastTimer;
+  document.querySelectorAll('.account-copy').forEach(button=>button.addEventListener('click',async()=>{
+    const value=button.dataset.account;
+    try{await navigator.clipboard.writeText(value)}catch{
+      const field=document.createElement('textarea');field.value=value;field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.select();document.execCommand('copy');field.remove();
+    }
+    accountToast.textContent='복사되었어요';accountToast.classList.add('visible');
+    clearTimeout(accountToastTimer);accountToastTimer=setTimeout(()=>accountToast.classList.remove('visible'),1800);
+  }));

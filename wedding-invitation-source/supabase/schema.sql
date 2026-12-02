@@ -1,5 +1,5 @@
 -- Run in Supabase SQL Editor after creating the host account.
--- Replace HOST_AUTH_USER_UUID with the UUID in Authentication > Users.
+-- Host account UUID is tied to the invited account in Authentication > Users.
 create extension if not exists pgcrypto;
 
 create table if not exists public.rsvps (
@@ -25,11 +25,11 @@ create policy "Guests can submit RSVP"
 drop policy if exists "Only host can view RSVP" on public.rsvps;
 create policy "Only host can view RSVP"
   on public.rsvps for select to authenticated
-  using (auth.uid() = 'HOST_AUTH_USER_UUID'::uuid);
+  using (auth.uid() = '9a52927c-6eb2-4f59-8bc7-bdd56303dcb6'::uuid);
 
 drop policy if exists "Only host can delete RSVP" on public.rsvps;
 create policy "Only host can delete RSVP"
   on public.rsvps for delete to authenticated
-  using (auth.uid() = 'HOST_AUTH_USER_UUID'::uuid);
+  using (auth.uid() = '9a52927c-6eb2-4f59-8bc7-bdd56303dcb6'::uuid);
 
 -- No public update policy is created. Anonymous visitors cannot select or delete rows.
