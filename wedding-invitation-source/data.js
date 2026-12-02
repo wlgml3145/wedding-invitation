@@ -14,13 +14,13 @@ window.INVITATION = {
   privacyPurpose: '좌석 및 식사 준비와 예식 안내를 위해 사용합니다.',
   privacyItems: '성함, 참석 여부, 동반 인원, 메시지',
   privacyPeriod: '예식일로부터 30일 후 파기',
-  photos: ['assets/IMG_2122.JPG', 'assets/WKD07977 복사.JPEG', 'assets/WKD07984 복사.JPEG'],
+  photos: ['assets/couple-01.jpg', 'assets/couple-02.jpg', 'assets/couple-03.jpg'],
   photoNotes: [
     '오래도록 서로의 가장 좋은 친구가 되어 행복하게 살겠습니다.',
     '함께 웃고, 천천히 서로를 알아가며 여기까지 왔어요.',
     '우리의 시작을 따뜻하게 지켜봐 주세요.'
   ],
-  mapImage: 'assets/청첩장약도.jpg'
+  mapImage: 'assets/venue-map.jpg'
 };
 // Supabase 프로젝트 연결 후 아래 값을 입력하세요. 공개 anon key만 사용합니다.
 window.RSVP_CONFIG = { url: '', anonKey: '', adminEmail: '' };

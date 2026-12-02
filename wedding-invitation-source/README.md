@@ -26,9 +26,9 @@ npm run build
 - 페이지 구조와 한국어 편지 내용: `index.html`
 - 색상, 여백, 봉투·종이 질감과 반응형 스타일: `styles.css`
 - 인터랙션: `app.js`
-- 사진 3장과 약도: `assets/`
+- 사진 3장과 약도: `assets/` (`couple-01.jpg`–`couple-03.jpg`, `venue-map.jpg`)
 
-이미지를 교체할 때 새 파일을 `assets/`에 넣고 `data.js`의 `photos` 또는 `mapImage` 경로를 수정하세요. 폴라로이드 사진 아래에는 이름이나 날짜가 표시되지 않습니다.
+이미지를 교체할 때 파일을 `assets/`에 넣고 `data.js`의 `photos` 또는 `mapImage` 경로를 수정하세요. 파일명은 영문·숫자와 하이픈을 권장합니다. 폴라로이드 사진 아래에는 이름이나 날짜가 표시되지 않습니다.
 
 ## RSVP 저장 설정
 
